@@ -1,0 +1,24 @@
+<html>
+<head>
+  <title>CHARACHTER COUNTER</title>
+  <style>
+    textarea { width: 700px; height: 400px; }
+    #cnt {align-items: center;  margin-top: 5px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>Write here:</h1>
+  <textarea id="TE" maxlength="1000"></textarea>
+  <div id="count">Total No. of Charachter :-> 0/1000</div>
+
+  <script>
+    let TE = document.getElementById("TE");
+    let count = document.getElementById("count");
+    let max = TE.maxLength;
+    TE.oninput = function() {
+      count.innerHTML = TE.value.length + "/" + max;
+    };
+    console.log("counter ready");
+  </script>
+</body>
+</html>
